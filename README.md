@@ -47,4 +47,4 @@ Fields used: `order_id`, `freight`, `order_date`, `ship_country`, `ship_via`.
 
 ## Files
 - [`queries.sql`](queries.sql): all SQL queries
-- [`report.md`](report.md): full report with conclusions and recommendations
+- [PDF report](report/report_retail.pdf): full report with conclusions and recommendations
